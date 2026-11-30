@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+.scannerwork/
+playwright-report/
+test-results/
+.env
+*.log
+*.tar
+.tools/
